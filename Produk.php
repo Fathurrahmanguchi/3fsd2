@@ -3,7 +3,6 @@
 $nama_produk = "Buku PHP untuk Pemula";
 $harga_produk = 120000;
 
-// Bonus: Diskon 10%
 $diskon = 0.1;
 $harga_setelah_diskon = $harga_produk - ($harga_produk * $diskon);
 ?>
