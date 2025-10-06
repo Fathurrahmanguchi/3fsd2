@@ -1,5 +1,5 @@
 <?php
-// Variabel produk
+
 $nama_produk = "Buku PHP untuk Pemula";
 $harga_produk = 120000;
 
